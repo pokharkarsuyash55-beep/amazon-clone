@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>dom project</title>
+    </head>
+    <body>
+        <p>Amazon Shipping  Calculator</p>
+        <input placeholder="Cost of order" class="js-cost-input"       onkeydown="
+            handleCostElement(event);
+        ">
+        <button onclick="
+            calulateTotal();
+        ">calculate</button>
+        <p class="js-total-cost"></p>
+
+        <script>
+            String(25);
+            console.log('25'-5);
+            console.log('25'+5);
+
+            window.document;
+            window.console.log('window');
+            
+
+            function handleCostElement(event){
+                console.log(event.key);
+                if(event.key==='Enter'){
+                    calulateTotal();
+                }
+            }
+
+            function calulateTotal(){
+                const inputElement=document.querySelector('.js-cost-input');
+                let cost=Number(inputElement.value);
+                if (cost<40){
+                    cost+=10;
+                }
+
+                document.querySelector('.js-total-cost').innerHTML=`$${cost}`;
+            }
+        </script>
+    </body>
+</html>

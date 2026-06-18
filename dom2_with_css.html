@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM project</title>
+        <style>
+            body{
+            font-family: Arial;
+           }
+
+           .js-subscribe-button{
+            border: none;
+            background-color: black;
+            color: white;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 15px;
+            padding-right: 15px;
+            font-weight: bold;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-bottom: 30px;
+           }
+
+           .js-subscribed{
+            background-color: rgb(240, 240, 240);
+            color: black;
+            
+           }
+
+        </style>
+    </head>
+    <body>
+        <p>YouTube Subscribe Button</p>
+        <button onclick="
+            subscribe();
+        " class="js-subscribe-button">subscribe</button>
+            
+        <script>
+            function subscribe(){
+                const buttonElement=document.querySelector('.js-subscribe-button');
+
+            if(buttonElement.innerText==='subscribe'){
+                buttonElement.innerHTML='subscribed';
+                buttonElement.classList.add('js-subscribed');
+            }else{
+                buttonElement.innerHTML='subscribe';
+                buttonElement.classList.remove('js-subscribed');
+            }
+        
+            }
+        </script>
+    </body>
+</html>

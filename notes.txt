@@ -1,0 +1,57 @@
+js is use to giving the instruction to the computer.
+it is a programming language to give instruction to computers.
+text with backticks(``)are called tamplate string.
+
+3 ways to create variable:-
+1.let
+2.const:-used to create constant variable.
+3.var
+
+gurad oprator:-&&
+A guard operator is a technique using the logical AND (&&) operator to execute code only when a condition is true, helping prevent errors and unnecessary execution.
+
+default oprator:-||
+The Nullish Coalescing Operator (??) is used to provide a default value when a variable is null or undefined. It helps avoid unintended replacement of valid values like 0, false, or an empty string
+
+json:-
+it similar to the js object 
+but with less features.
+it is universal.
+we can send data between computers
+
+localStorage:-
+Data remains after browser closes.
+Long-term storage.
+it only supports strings.
+
+autoboxing:-
+Autoboxing is a JavaScript feature where primitive values such as strings, numbers, and booleans are automatically wrapped in their corresponding object types when methods or properties are accessed on them. This allows primitives to behave like objects temporarily.
+ex.
+'hello'.toUpperCase();
+
+DOM:-Document Object Model
+DOM (Document Object Model) is a tree-like representation of an HTML document that allows JavaScript to access and manipulate elements, attributes, styles, and content dynamically.
+the document object represents/models the webpage.
+dom combines js and html together. 
+
+array:-
+another type of value
+represent a list of value.
+
+
+foreach():-
+it is just like a loop function.
+it work on array.
+
+filter():-
+filter() function used to filter the array .
+it is just like foreach() method.
+
+map():-
+it transform an array into another array.
+it is same as previous 2 methods.
+
+closure:-
+if a function has access to a value.
+it will always have access to that value.
+value gets packaged together (enclosed) with the function.
