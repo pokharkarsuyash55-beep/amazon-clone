@@ -80,11 +80,14 @@ document.querySelectorAll('.js-add-to-cart').forEach((button)=>{
       });
     }
 
-    cart.push({
-      productId:productId,
-      quntity:1
+    let cartQuantity=0;
+    cart.forEach((item)=>{
+      cartQuantity+=item.quntity;
     });
 
+    document.querySelector('.js-cart-quantity').innerHTML=cartQuantity;
+
+    console.log(cartQuantity);
     console.log(cart);
   });
 });
