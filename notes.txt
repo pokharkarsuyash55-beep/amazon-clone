@@ -63,3 +63,18 @@ it allows us to attach any information to an element
 have to start with "data-"
 then give it any name
 data-product-name="${product.name}"
+
+module:-
+helps us to avoid naming conflicts.
+don't worry about oreder of files.
+
+to create a module:-
+1.create a file 
+2.don't load the file with <script>
+
+any variables we create inside the file,will be contained inside the file.
+
+get a variable out of a file:-
+1.add type="module" attribute
+2.export
+3.import
