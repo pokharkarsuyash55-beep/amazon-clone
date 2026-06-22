@@ -91,3 +91,14 @@ default export:-
 another way of exporting
 we can use it when we only want to export 1 thing
 each file can have only 1 default export.
+
+MVC=Model-view-controller:-
+split our code in 3 parts:-
+1.model:-
+saves and manages the data.
+
+2.view:-
+takes the data and displays it on the page.
+
+3.controller:-
+runs some code when we interact with the page.
