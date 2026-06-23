@@ -102,3 +102,13 @@ takes the data and displays it on the page.
 
 3.controller:-
 runs some code when we interact with the page.
+
+Automated testing:-
+using code to test code.
+
+there are 2 types of test cases:-
+1.basic test cases:-
+test if the code is working
+
+2.edge cases:-
+test with values that are tricky
