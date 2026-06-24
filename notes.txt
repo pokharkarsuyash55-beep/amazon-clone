@@ -114,4 +114,7 @@ test if the code is working
 test with values that are tricky
 
 testing framework:-
-it is a external library that helps us write tests easier
+it is a external library that helps us write tests easier.
+
+flaky test:-
+test that sometimes passes and sometimes fails
