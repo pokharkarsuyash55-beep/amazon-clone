@@ -127,3 +127,9 @@ test multipal piece of code.
 
 hooks:-
 lets us run some code for each test.
+
+object oriented programming:-
+another style of programming
+(another way to write a code)
+organizing code in the objects.
+tries to represent the real world.
