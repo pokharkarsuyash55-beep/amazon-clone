@@ -30,7 +30,7 @@ export function renderOrderSummery(){
     );
 
     cartSummaryHTML += `
-      <div class="cart-item-container js-cart-item-container-${matchingProduct.id}">
+      <div class="cart-item-container js-cart-item-container js-cart-item-container-${matchingProduct.id}">
         <div class="delivery-date">
           Delivery date: ${dateString}
         </div>
@@ -48,7 +48,7 @@ export function renderOrderSummery(){
               $${formatCurrency(matchingProduct.priceCents)}
             </div>
 
-            <div class="product-quantity">
+            <div class="product-quantity js-product-quantity-${matchingProduct.id}">
               <span>
                 Quantity:
                 <span class="quantity-label">
@@ -61,7 +61,7 @@ export function renderOrderSummery(){
               </span>
 
               <span
-                class="delete-quantity-link link-primary js-delete-quantity-link"
+                class="delete-quantity-link link-primary js-delete-quantity-link js-delete-link-${matchingProduct.id}"
                 data-product-id="${matchingProduct.id}">
                 Delete
               </span>
@@ -104,11 +104,11 @@ export function renderOrderSummery(){
 
       html += `
         <div class="delivery-option js-delivery-option"
-        data-product-id="${matchingProduct.id}",
+        data-product-id="${matchingProduct.id}"
         data-delivery-option-id=${deliveryOption.id}>
           <input
             type="radio" 
-            ${isChecked ? 'Checked':''}
+            ${isChecked ? 'checked':''}
             class="delivery-option-input"
             name="delivery-option-${matchingProduct.id}">
 
