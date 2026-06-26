@@ -149,3 +149,6 @@ it is better way to genrate objects in oops.
 
 for creating private variable we use # before the variable.
 for creating private method we use # before the variable.
+
+inhritance:-
+let us reuse code between classes.
