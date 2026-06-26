@@ -146,3 +146,6 @@ it lets us put this setup code inside the class.
 has to be named 'constructor'
 should not return anything.
 it is better way to genrate objects in oops.
+
+for creating private variable we use # before the variable.
+for creating private method we use # before the variable.
