@@ -133,3 +133,16 @@ another style of programming
 (another way to write a code)
 organizing code in the objects.
 tries to represent the real world.
+organizinf our code into objects.
+(tries to represent the real world).
+
+class :-
+object genrator.
+help us generate objects.
+
+constructor:-
+let us run setup code.
+it lets us put this setup code inside the class.
+has to be named 'constructor'
+should not return anything.
+it is better way to genrate objects in oops.
