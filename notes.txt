@@ -150,5 +150,13 @@ it is better way to genrate objects in oops.
 for creating private variable we use # before the variable.
 for creating private method we use # before the variable.
 
-inhritance:-
+inheritance:-
 let us reuse code between classes.
+
+built-in classes :-
+classes that are provided by the language.
+
+"this"lets anobject access own properties.
+inside a method, this poins to outer object
+inside function ,this=undefinedd but we cn change it
+arrow function ,do not change the value of this.
