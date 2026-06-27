@@ -160,3 +160,14 @@ classes that are provided by the language.
 inside a method, this poins to outer object
 inside function ,this=undefinedd but we cn change it
 arrow function ,do not change the value of this.
+
+backend:-
+it is a another computer that manages the data of the website.
+request=message
+types of request in http beckend:-
+1.GET
+2.POST
+3.PUT
+4.DELETE
+
+usiing a browser = making a get request
