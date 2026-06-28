@@ -174,3 +174,16 @@ using a browser = making a get request
 
 callback:-
 a function to run in the future.
+
+promises:-
+better way to handle asynchronus code
+similar to done ( function in jasmine
+let us wait for some code to finish, before going to the next step.
+promises let us flatten our code.
+promise.all() :-
+let us run multipal promises at the same time.
+and wait for all of them to finish.
+
+resolve is a function
+similare to done
+let us control when to go to the next step.
