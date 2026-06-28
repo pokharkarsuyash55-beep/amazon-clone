@@ -187,3 +187,7 @@ and wait for all of them to finish.
 resolve is a function
 similare to done
 let us control when to go to the next step.
+
+fetch(:-
+better way to make HTTP requests.
+fetch() uses a promise.
