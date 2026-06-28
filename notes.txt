@@ -170,4 +170,7 @@ types of request in http beckend:-
 3.PUT
 4.DELETE
 
-usiing a browser = making a get request
+using a browser = making a get request
+
+callback:-
+a function to run in the future.
