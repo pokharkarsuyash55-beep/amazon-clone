@@ -165,10 +165,10 @@ backend:-
 it is a another computer that manages the data of the website.
 request=message
 types of request in http beckend:-
-1.GET
-2.POST
-3.PUT
-4.DELETE
+1.GET:- get somehing from backend
+2.POST:-create something
+3.PUT:-update something
+4.DELETE:-delete something
 
 using a browser = making a get request
 
@@ -206,6 +206,7 @@ async await can only be used with promises.
 error handling:-
 when we're sending HTTP requests,we could get unexpected error.
 we can manually create error using throw.
+when we use promises there are 2 ways to create error.
 
 try catch:-
 it meant to handle unexpected errors.(code is correct,outside our control)
