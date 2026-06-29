@@ -210,3 +210,6 @@ when we use promises there are 2 ways to create error.
 
 try catch:-
 it meant to handle unexpected errors.(code is correct,outside our control)
+
+url parameters:-
+let us save the data directly in the url
