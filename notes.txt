@@ -191,3 +191,14 @@ let us control when to go to the next step.
 fetch(:-
 better way to make HTTP requests.
 fetch() uses a promise.
+
+async await:-
+even better way to handle asynchronus code.
+makes a fuction return a promise
+async let us use await
+
+await :-
+let us wait for a promise to finish before going to the next line.
+it let us use asynchronus code like a normal code.
+we only use awaite ,when we're inside the async function.
+async await can only be used with promises.
