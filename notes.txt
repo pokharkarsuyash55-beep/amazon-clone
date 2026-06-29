@@ -202,3 +202,10 @@ let us wait for a promise to finish before going to the next line.
 it let us use asynchronus code like a normal code.
 we only use awaite ,when we're inside the async function.
 async await can only be used with promises.
+
+error handling:-
+when we're sending HTTP requests,we could get unexpected error.
+we can manually create error using throw.
+
+try catch:-
+it meant to handle unexpected errors.(code is correct,outside our control)
