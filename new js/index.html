@@ -2,41 +2,31 @@
 <html lang="en">
 <head>
     <title>Learning html</title>
-    <style>
-        #title{
-            color: red;
-            font-size: 50px;
-            align-items: center;
-            font-family: 'arial';
-        }
-        .article{
-            color: blue;
-            font-size: 20px;
-            font-family: 'arial';
-        }
-    </style>
+    <link rel="stylesheet" href="styles/index.css">
 </head>
 <body>
-    <h1 id="title">New JS File</h1>
-    <hr>
-    <p class="article">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Porro minus alias laborum veritatis repellendus doloribus obcaecati iure dolores eius excepturi commodi tempore nam odit nobis corporis, consequuntur totam? Temporibus, magnam!</p>
-    <button id="button">Click me</button> <br>
-    <button id="pushButton">Push me</button> <br>
-    <a href="https://www.knowledgegate.in" target="_blank">Visit KnowledgeGate</a>
-    <script>
-        document.getElementById("button").addEventListener("click", function(){
-            alert("Button clicked!");
-        });
+    <main>
+        <h1 id="title">New JS File</h1>
+        <hr>
+        <p class="article">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Porro minus alias laborum veritatis repellendus doloribus obcaecati iure dolores eius excepturi commodi tempore nam odit nobis corporis, consequuntur totam? Temporibus, magnam!</p>
 
-        document.getElementById("pushButton").addEventListener("click", function(){
-            alert("Push button clicked!");
-        });
+        <button id="button" onclick="alert('Button clicked!')">Click me</button> <br>
 
-        document.getElementsByClassName("article")[0].innerHTML = "This is a new article content.";
-        
-        document.querySelector(".article").style.color = "green";
+        <button id="pushButton" onclick="alert('Push button clicked!')">Push me</button> <br>
 
-        // document.body.innerHTML='<button id="newButton">New Button</button>'; 
-    </script>
+        <a href="https://www.knowledgegate.in" target="_blank">Visit KnowledgeGate</a>
+
+        <hr>
+        <br> <button>click</button>
+
+        <br> <button id="id" >id button</button>
+        <br> <button class="class"           >class button</button>
+
+        <br>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore quos vero harum eveniet asperiores eaque, ea nulla ipsum illum dolorem porro numquam voluptatem quo ad provident excepturi delectus tenetur esse!</p>
+
+
+        <script src="scripts/index.js"></script>
+    </main>
 </body>
 </html>
