@@ -24,9 +24,26 @@
 
         <br>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore quos vero harum eveniet asperiores eaque, ea nulla ipsum illum dolorem porro numquam voluptatem quo ad provident excepturi delectus tenetur esse!</p>
+        <hr>
 
+        <button class="add-to-bag" onclick="
+            cartQuantity+=1;
+            document.querySelector('.heading').innerText=`your bag has ${cartQuantity} items`;
+        ">Add to bag</button>
 
-        <script src="scripts/index.js"></script>
+        <button class="wishlist" onclick="
+            cartQuantity+=2;
+            document.querySelector('.heading').innerText=`your bag has ${cartQuantity} items`;
+        ">move to wishlist</button>
+
+        <button class="add-items" onclick="
+            cartQuantity+=3;
+            document.querySelector('.heading').innerText=`your bag has ${cartQuantity} items`
+        ;">Add  1+1 sales item</button>
+        <h1 class="heading"></h1>
+        <p class="para"></p>
+        <!-- <script src="scripts/index.js"></script> -->
+        <script src="scripts/variables.js"></script>
     </main>
 </body>
 </html>
