@@ -1,5 +1,7 @@
+ let computerChoice;
+
  function playGame() {
-    let computerChoice = computerMove();
+    computerChoice = computerMove();
 
     let userChoice = this.innerText;
 
@@ -9,7 +11,7 @@
 
 function computerMove() {
     let randomNumber = Math.floor(Math.random() * 3);
-    let computerChoice = '';
+    computerChoice = '';
     if(randomNumber === 0){
         computerChoice = 'Bat';
     } else if(randomNumber === 1){
@@ -22,7 +24,7 @@ function computerMove() {
 }
 
 function userMove(move) {
-    let computerChoice = computerMove();
+    computerChoice = computerMove();
      let result = '';    
     if(move === computerChoice){
         result = 'It\'s a tie!';
