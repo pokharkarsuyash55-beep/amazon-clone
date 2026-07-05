@@ -2,19 +2,9 @@
     let computerChoice = computerMove();
 
     let userChoice = this.innerText;
-    let result = '';    
-    if(userChoice === computerChoice){
-        result = 'It\'s a tie!';
-    } else if(
-        (userChoice === 'Bat' && computerChoice === 'Ball') ||
-        (userChoice === 'Ball' && computerChoice === 'Stump') ||
-        (userChoice === 'Stump' && computerChoice === 'Bat')
-    ){
-        result = 'You win!';
-    } else {
-        result = 'Computer wins!';
-    }
-    alert(`${userChoice} vs ${computerChoice}: ${result}`);
+
+    userMove(userChoice);
+   
 }
 
 function computerMove() {
@@ -29,4 +19,21 @@ function computerMove() {
     }
 
     return computerChoice;
+}
+
+function userMove(move) {
+    let computerChoice = computerMove();
+     let result = '';    
+    if(move === computerChoice){
+        result = 'It\'s a tie!';
+    } else if(
+        (move === 'Bat' && computerChoice === 'Ball') ||
+        (move === 'Ball' && computerChoice === 'Stump') ||
+        (move === 'Stump' && computerChoice === 'Bat')
+    ){
+        result = 'You win!';
+    } else {
+        result = 'Computer wins!';
+    }
+    alert(`${move} vs ${computerChoice}: ${result}`);
 }
