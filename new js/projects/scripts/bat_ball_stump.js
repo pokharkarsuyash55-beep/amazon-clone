@@ -1,4 +1,13 @@
  let computerChoice;
+ let score={
+    user:0,
+    computer:0,
+    ties:0,
+    displayScore:function(){
+        return `User: ${this.user}, Computer: ${this.computer}, Ties: ${this.ties}`;
+    }
+ };
+
 
  function playGame() {
     computerChoice = computerMove();
@@ -28,14 +37,21 @@ function userMove(move) {
      let result = '';    
     if(move === computerChoice){
         result = 'It\'s a tie!';
+        score.ties++;
     } else if(
         (move === 'Bat' && computerChoice === 'Ball') ||
         (move === 'Ball' && computerChoice === 'Stump') ||
         (move === 'Stump' && computerChoice === 'Bat')
     ){
         result = 'You win!';
+        score.user++;
     } else {
         result = 'Computer wins!';
+        score.computer++;
     }
     alert(`${move} vs ${computerChoice}: ${result}`);
+    document.getElementById('user-score').innerText = score.user;
+    document.getElementById('computer-score').innerText = score.computer;
+    document.getElementById('ties-score').innerText = score.ties;
+    console.log(score.displayScore());   
 }
