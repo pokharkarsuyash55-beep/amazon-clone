@@ -1,0 +1,96 @@
+// let a=1;
+// while(a<=10){
+//     console.log(a);
+//     a++;
+// }
+// console.log('final value: '+a);
+
+// let num=0;
+// while(num<1){
+//     console.log(num);
+//     num=Math.random()*2;
+// }
+// console.log('final value: '+num);
+
+// let num=0;
+// do{
+//     console.log(num);
+//     num++;
+// }while(num<5);
+
+// do{
+//     console.log(num);
+//     num++;
+// }while(num>5);
+
+// let n=0;
+// for (n;n<=5;n++){
+//     console.log(n);
+// }
+
+// let arr=[4,5,6,5,6,88,65,25,-6,8,-7]
+// for (let i=0;i<arr.length;i++){
+//     console.log(arr[i]);
+// }
+
+// let arr=[3,6,7,9,4];
+// let sum=0;
+// for (let i=0;i<arr.length;i++){
+//     sum+=arr[i];
+// }
+// console.log(`sum: ${sum}`);
+
+// let square=[];
+// for (let i=0;i<arr.length;i++){
+//     square.push(arr[i]*arr[i]);
+// }
+// console.log(square);
+
+// for(let i=0;i<50;i++){
+//     console.log(i);
+//     if(i===34){
+//         break;
+//     }
+// }
+
+// for(let i=1;i<=10;i++){
+//     if(i===5){
+//         continue;
+//     }
+//     console.log(i);
+// }
+
+// function isPrime(num){
+//     for(let i=2;i<num;i++){
+//         if(num%i===0){
+//             return false;
+//         }
+//     }
+//     return true;
+// }
+// let num=2;
+// let count=0;
+// while(true){
+//     if (isPrime(num)){
+//         console.log(num);
+//         count++; 
+//         if(count>=5){
+//             break;
+//         }
+//     }
+//     num++;
+// }
+
+// for(let i=10 ;i>0;i--){
+//     console.log(i);
+// }
+// for(let i=0 ;i<10;i++){
+//     console.log(10-i);
+// }
+
+let num=[1,-6,5,7,-98];
+for(let i=0;i<num.length;i++){
+    if(num[i]>0){
+        console.log(num[i]);
+    }
+}
