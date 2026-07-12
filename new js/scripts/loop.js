@@ -103,3 +103,9 @@ for (let i=0;i<arr.length;i++){
 arr.forEach((num)=>{
     console.log(num);
 });
+
+let arr1=[1,2,3,4,5];
+let square=arr1.map((num)=>{
+    return num*num;
+});
+console.log(square);
