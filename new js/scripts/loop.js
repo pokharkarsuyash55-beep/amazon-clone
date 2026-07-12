@@ -95,17 +95,55 @@
 //     }
 // }
 
-let arr=[3,5,7,9];
-for (let i=0;i<arr.length;i++){
-    console.log(arr[i]);
-}
+// let arr=[3,5,7,9];
+// for (let i=0;i<arr.length;i++){
+//     console.log(arr[i]);
+// }
 
+// arr.forEach((num)=>{
+//     console.log(num);
+// });
+
+// let arr1=[1,2,3,4,5];
+// let square=arr1.map((num)=>{
+//     return num*num;
+// });
+// console.log(square);
+
+// let multiply=(num1,num2)=>{
+//     return num1*num2;
+// }
+
+// console.log(multiply(4,5));
+
+// let add = () => {
+//     return 4 + 5;
+// };
+
+// function runTwice(fun) {
+//     return [fun(), fun()];
+// }
+
+// console.log(runTwice(add));
+
+// let button=document.querySelector('.sub-button');
+// button.addEventListener('click',()=>{
+//     setTimeout(doubleSize,2000);
+// })
+// function doubleSize(){
+//     let button=document.querySelector('.sub-button');
+
+//     button.classList.add('size-double');
+// }
+
+let arr=[1,2,3,4,5,6,7];
+let sum=0;
 arr.forEach((num)=>{
-    console.log(num);
+    sum+=num;
 });
+console.log(sum);
 
-let arr1=[1,2,3,4,5];
-let square=arr1.map((num)=>{
+let square=arr.map((num)=>{
     return num*num;
-});
+})
 console.log(square);
