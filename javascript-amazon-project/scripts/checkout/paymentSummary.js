@@ -1,33 +1,37 @@
 import { cart } from "../../data/cart.js";
 import { getDeliveryOption } from "../../data/deliveryOptions.js";
 import { getProduct } from "../../data/products.js";
-import { formatCurrency} from "../utils/money.js";
+import { formatCurrency } from "../utils/money.js";
 import { addOrder } from "../../data/orders.js";
 
-export function renderPaymentSummary(){
-    let productPriceCents=0;
-    let shippingPriceCents=0;
+export function renderPaymentSummary() {
+    let productPriceCents = 0;
+    let shippingPriceCents = 0;
+    let totalItems = 0;
 
     cart.forEach((cartItem) => {
         const product = getProduct(cartItem.productId);
-       
+
+        if (!product) return;
+
         productPriceCents += product.priceCents * cartItem.quantity;
+        totalItems += cartItem.quantity;
 
-        const deliveryOption=getDeliveryOption(cartItem.deliveryOptionId);
-        shippingPriceCents+=deliveryOption.priceCents;
+        const deliveryOption = getDeliveryOption(cartItem.deliveryOptionId);
+        shippingPriceCents += deliveryOption.priceCents;
     });
-    const totalBeforeTaxCents=productPriceCents+shippingPriceCents;
-    const taxCents=totalBeforeTaxCents*0.1;
-    const totalCents=totalBeforeTaxCents+taxCents;
-    
 
-    const paymentSummaryHtml=`
-      <div class="payment-summary-title">
+    const totalBeforeTaxCents = productPriceCents + shippingPriceCents;
+    const taxCents = totalBeforeTaxCents * 0.1;
+    const totalCents = totalBeforeTaxCents + taxCents;
+
+    const paymentSummaryHtml = `
+        <div class="payment-summary-title">
             Order Summary
         </div>
 
         <div class="payment-summary-row">
-            <div>Items (3):</div>
+            <div>Items (${totalItems}):</div>
             <div class="payment-summary-money">
                 $${formatCurrency(productPriceCents)}
             </div>
@@ -66,31 +70,37 @@ export function renderPaymentSummary(){
         </button>
     `;
 
-    document.querySelector('.js-payment-summary').innerHTML=paymentSummaryHtml;
+    document.querySelector('.js-payment-summary').innerHTML = paymentSummaryHtml;
 
-    document.querySelector('.js-place-order')
-  .addEventListener('click', async () => {
-    try {
-      const response = await fetch(
-      'https://supersimplebackend.dev/orders',
-        {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json'
-          },
-          body: JSON.stringify({
-            cart
-          })
+    document.querySelector('.js-place-order').addEventListener('click', async () => {
+        if (cart.length === 0) return;
+
+        try {
+            const response = await fetch(
+                'https://supersimplebackend.dev/orders',
+                {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        cart
+                    })
+                }
+            );
+
+            if (!response.ok) {
+                throw new Error(`Order request failed: ${response.status}`);
+            }
+
+            const order = await response.json();
+
+            addOrder(order);
+
+            window.location.href = 'orders.html';
+
+        } catch (error) {
+            console.error('Unexpected error. Please try again later.', error);
         }
-      );
-
-      const order = await response.json();
-      
-      addOrder(order);
-    } catch (error) {
-      console.log('Unexpected error. Please try again later.');
-    }
-
-    window.location.href='orders.html';
-  });
+    });
 }

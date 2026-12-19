@@ -2,10 +2,16 @@ export let cart;
 
 loadFromStorage();
 
-export function loadFromStorage(){
-  cart = JSON.parse(localStorage.getItem('cart'));
+export function loadFromStorage() {
+  const storedCart = localStorage.getItem('cart');
 
-  if (!cart) {
+  try {
+    cart = storedCart ? JSON.parse(storedCart) : null;
+  } catch {
+    cart = null;
+  }
+
+  if (!Array.isArray(cart)) {
     cart = [
       {
         productId: 'e43638ce-6aa0-4b85-b27f-e1d07eb678c6',
@@ -18,6 +24,8 @@ export function loadFromStorage(){
         deliveryOptionId: '2'
       }
     ];
+
+    saveToStorage();
   }
 }
 
@@ -26,13 +34,9 @@ function saveToStorage() {
 }
 
 export function addToCart(productId) {
-  let matchingItem;
-
-  cart.forEach((cartItem) => {
-    if (productId === cartItem.productId) {
-      matchingItem = cartItem;
-    }
-  });
+  const matchingItem = cart.find(
+    cartItem => productId === cartItem.productId
+  );
 
   if (matchingItem) {
     matchingItem.quantity += 1;
@@ -48,41 +52,40 @@ export function addToCart(productId) {
 }
 
 export function removeFromCart(productId) {
-  const newCart = [];
+  cart = cart.filter(
+    cartItem => cartItem.productId !== productId
+  );
 
-  cart.forEach((cartItem) => {
-    if (cartItem.productId !== productId) {
-      newCart.push(cartItem);
-    }
-  });
-
-  cart = newCart;
   saveToStorage();
 }
 
 export function updateDeliveryOption(productId, deliveryOptionId) {
-  let matchingItem;
-
-  cart.forEach((cartItem) => {
-    if (productId === cartItem.productId) {
-      matchingItem = cartItem;
-    }
-  });
+  const matchingItem = cart.find(
+    cartItem => productId === cartItem.productId
+  );
 
   if (matchingItem) {
     matchingItem.deliveryOptionId = deliveryOptionId;
+    saveToStorage();
   }
-
-  saveToStorage();
 }
 
-export function loadCart(fun){
-  const xhr=new XMLHttpRequest();
-  xhr.addEventListener('load',()=>{
+export function loadCart(fun) {
+  const xhr = new XMLHttpRequest();
 
-    console.log(xhr.response);
-    fun();
+  xhr.addEventListener('load', () => {
+    if (xhr.status >= 200 && xhr.status < 300) {
+      console.log(xhr.response);
+      fun();
+    } else {
+      console.error('Failed to load cart:', xhr.status);
+    }
   });
-  xhr.open('GET','https://supersimplebackend.dev/cart');
+
+  xhr.addEventListener('error', () => {
+    console.error('Network error while loading cart.');
+  });
+
+  xhr.open('GET', 'https://supersimplebackend.dev/cart');
   xhr.send();
 }

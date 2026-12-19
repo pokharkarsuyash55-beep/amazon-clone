@@ -1,10 +1,9 @@
 import { cart, addToCart } from '../data/cart.js';
-import { products,loadProducts } from '../data/products.js';
-import { formatCurrency } from './utils/money.js';
+import { products, loadProducts } from '../data/products.js';
 
 loadProducts(renderProductGrid);
 
-function renderProductGrid(){
+function renderProductGrid() {
   let productsHtml = '';
 
   products.forEach((product) => {
@@ -32,7 +31,7 @@ function renderProductGrid(){
         </div>
 
         <div class="product-quantity-container">
-          <select>
+          <select class="js-quantity-selector">
             <option selected value="1">1</option>
             <option value="2">2</option>
             <option value="3">3</option>
@@ -75,8 +74,7 @@ function renderProductGrid(){
       cartQuantity += cartItem.quantity;
     });
 
-    document.querySelector('.js-cart-quantity').innerHTML =
-      cartQuantity;
+    document.querySelector('.js-cart-quantity').innerHTML = cartQuantity;
   }
 
   document.querySelectorAll('.js-add-to-cart')
@@ -84,7 +82,12 @@ function renderProductGrid(){
       button.addEventListener('click', () => {
         const productId = button.dataset.productId;
 
-        addToCart(productId);
+        const productContainer = button.closest('.product-container');
+        const quantity = Number(
+          productContainer.querySelector('.js-quantity-selector').value
+        );
+
+        addToCart(productId, quantity);
 
         updateCartQuantity();
       });
