@@ -1,50 +1,44 @@
+
 <!DOCTYPE html>
 <html>
   <head>
     <title>Orders</title>
-
-    <!-- This code is needed for responsive design to work.
-      (Responsive design = make the website look good on
-      smaller screen sizes like a phone or a tablet). -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Load a font called Roboto from Google Fonts. -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <!-- Here are the CSS files for this page. -->
     <link rel="stylesheet" href="styles/shared/general.css">
     <link rel="stylesheet" href="styles/shared/amazon-header.css">
     <link rel="stylesheet" href="styles/pages/orders.css">
   </head>
+
   <body>
     <div class="amazon-header">
       <div class="amazon-header-left-section">
         <a href="amazon.html" class="header-link">
-          <img class="amazon-logo"
-            src="images/amazon-logo-white.png">
-          <img class="amazon-mobile-logo"
-            src="images/amazon-mobile-logo-white.png">
+          <img class="amazon-logo" src="images/amazon-logo-white.png" alt="Amazon">
+          <img class="amazon-mobile-logo" src="images/amazon-mobile-logo-white.png" alt="Amazon">
         </a>
       </div>
 
       <div class="amazon-header-middle-section">
-        <input class="search-bar" type="text" placeholder="Search">
+        <input class="search-bar" type="text" placeholder="Search" aria-label="Search products">
 
-        <button class="search-button">
-          <img class="search-icon" src="images/icons/search-icon.png">
+        <button class="search-button" type="button" aria-label="Search">
+          <img class="search-icon" src="images/icons/search-icon.png" alt="">
         </button>
       </div>
 
       <div class="amazon-header-right-section">
         <a class="orders-link header-link" href="orders.html">
           <span class="returns-text">Returns</span>
-          <span class="orders-text">& Orders</span>
+          <span class="orders-text">&amp; Orders</span>
         </a>
 
         <a class="cart-link header-link" href="checkout.html">
-          <img class="cart-icon" src="images/icons/cart-icon.png">
+          <img class="cart-icon" src="images/icons/cart-icon.png" alt="">
           <div class="cart-quantity">3</div>
           <div class="cart-text">Cart</div>
         </a>
@@ -55,14 +49,15 @@
       <div class="page-title">Your Orders</div>
 
       <div class="orders-grid">
+
         <div class="order-container">
-          
           <div class="order-header">
             <div class="order-header-left-section">
               <div class="order-date">
                 <div class="order-header-label">Order Placed:</div>
                 <div>August 12</div>
               </div>
+
               <div class="order-total">
                 <div class="order-header-label">Total:</div>
                 <div>$35.06</div>
@@ -77,71 +72,57 @@
 
           <div class="order-details-grid">
             <div class="product-image-container">
-              <img src="images/products/athletic-cotton-socks-6-pairs.jpg">
+              <img src="images/products/athletic-cotton-socks-6-pairs.jpg" alt="Black and Gray Athletic Cotton Socks">
             </div>
 
             <div class="product-details">
-              <div class="product-name">
-                Black and Gray Athletic Cotton Socks - 6 Pairs
-              </div>
-              <div class="product-delivery-date">
-                Arriving on: August 15
-              </div>
-              <div class="product-quantity">
-                Quantity: 1
-              </div>
-              <button class="buy-again-button button-primary">
-                <img class="buy-again-icon" src="images/icons/buy-again.png">
+              <div class="product-name">Black and Gray Athletic Cotton Socks - 6 Pairs</div>
+              <div class="product-delivery-date">Arriving on: August 15</div>
+              <div class="product-quantity">Quantity: 1</div>
+
+              <button class="buy-again-button button-primary" type="button">
+                <img class="buy-again-icon" src="images/icons/buy-again.png" alt="">
                 <span class="buy-again-message">Buy it again</span>
               </button>
             </div>
 
             <div class="product-actions">
-              <a href="tracking.html?orederId=123&productId=456">
-                <button class="track-package-button button-secondary">
-                  Track package
-                </button>
+              <a class="track-package-button button-secondary" href="tracking.html?orderId=27cba69d-4c3d-4098-b42d-ac7fa62b7664&productId=456">
+                Track package
               </a>
             </div>
 
             <div class="product-image-container">
-              <img src="images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg">
+              <img src="images/products/adults-plain-cotton-tshirt-2-pack-teal.jpg" alt="Adults Plain Cotton T-Shirt">
             </div>
 
             <div class="product-details">
-              <div class="product-name">
-                Adults Plain Cotton T-Shirt - 2 Pack
-              </div>
-              <div class="product-delivery-date">
-                Arriving on: August 19
-              </div>
-              <div class="product-quantity">
-                Quantity: 2
-              </div>
-              <button class="buy-again-button button-primary">
-                <img class="buy-again-icon" src="images/icons/buy-again.png">
+              <div class="product-name">Adults Plain Cotton T-Shirt - 2 Pack</div>
+              <div class="product-delivery-date">Arriving on: August 19</div>
+              <div class="product-quantity">Quantity: 2</div>
+
+              <button class="buy-again-button button-primary" type="button">
+                <img class="buy-again-icon" src="images/icons/buy-again.png" alt="">
                 <span class="buy-again-message">Buy it again</span>
               </button>
             </div>
 
             <div class="product-actions">
-              <a href="tracking.html">
-                <button class="track-package-button button-secondary">
-                  Track package
-                </button>
+              <a class="track-package-button button-secondary" href="tracking.html?orderId=27cba69d-4c3d-4098-b42d-ac7fa62b7664&productId=457">
+                Track package
               </a>
             </div>
           </div>
         </div>
 
         <div class="order-container">
-
           <div class="order-header">
             <div class="order-header-left-section">
               <div class="order-date">
                 <div class="order-header-label">Order Placed:</div>
                 <div>June 10</div>
               </div>
+
               <div class="order-total">
                 <div class="order-header-label">Total:</div>
                 <div>$41.90</div>
@@ -156,34 +137,28 @@
 
           <div class="order-details-grid">
             <div class="product-image-container">
-              <img src="images/products/intermediate-composite-basketball.jpg">
+              <img src="images/products/intermediate-composite-basketball.jpg" alt="Intermediate Size Basketball">
             </div>
 
             <div class="product-details">
-              <div class="product-name">
-                Intermediate Size Basketball
-              </div>
-              <div class="product-delivery-date">
-                Arriving on: June 17
-              </div>
-              <div class="product-quantity">
-                Quantity: 2
-              </div>
-              <button class="buy-again-button button-primary">
-                <img class="buy-again-icon" src="images/icons/buy-again.png">
+              <div class="product-name">Intermediate Size Basketball</div>
+              <div class="product-delivery-date">Arriving on: June 17</div>
+              <div class="product-quantity">Quantity: 2</div>
+
+              <button class="buy-again-button button-primary" type="button">
+                <img class="buy-again-icon" src="images/icons/buy-again.png" alt="">
                 <span class="buy-again-message">Buy it again</span>
               </button>
             </div>
 
             <div class="product-actions">
-              <a href="tracking.html">
-                <button class="track-package-button button-secondary">
-                  Track package
-                </button>
+              <a class="track-package-button button-secondary" href="tracking.html?orderId=b6b6c212-d30e-4d4a-805d-90b52ce6b37d&productId=458">
+                Track package
               </a>
             </div>
           </div>
         </div>
+
       </div>
     </div>
   </body>
