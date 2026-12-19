@@ -1,3 +1,4 @@
+
 .amazon-header {
   background-color: rgb(19, 25, 33);
   color: white;
@@ -13,10 +14,12 @@
   left: 0;
   right: 0;
   height: 60px;
+  z-index: 1000;
 }
 
 .amazon-header-left-section {
   width: 180px;
+  flex-shrink: 0;
 }
 
 @media (max-width: 800px) {
@@ -65,11 +68,13 @@
   margin-left: 10px;
   margin-right: 10px;
   display: flex;
+  min-width: 0;
 }
 
 .search-bar {
   flex: 1;
   width: 0;
+  min-width: 0;
   font-size: 16px;
   height: 38px;
   padding-left: 15px;
@@ -88,6 +93,7 @@
   border-top-right-radius: 4px;
   border-bottom-right-radius: 4px;
   flex-shrink: 0;
+  cursor: pointer;
 }
 
 .search-icon {
@@ -143,7 +149,7 @@
   position: absolute;
   top: 4px;
   left: 22px;
-  
+
   width: 26px;
   text-align: center;
 }

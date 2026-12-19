@@ -1,3 +1,4 @@
+
 .checkout-header {
   height: 60px;
   padding-left: 30px;
@@ -24,6 +25,7 @@
 
 .checkout-header-left-section {
   width: 150px;
+  flex-shrink: 0;
 }
 
 .amazon-logo {
@@ -35,10 +37,6 @@
   display: none;
 }
 
-/* @media is used to create responsive design (making the
-   website look good on any screen size). This @media
-   means when the screen width is 575px or less, different
-   styles (inside the {...}) will be applied. */
 @media (max-width: 575px) {
   .checkout-header-left-section {
     width: auto;
@@ -57,7 +55,7 @@
 
 .checkout-header-middle-section {
   flex: 1;
-  flex-shrink: 0;
+  min-width: 0;
   text-align: center;
 
   font-size: 25px;
@@ -74,6 +72,10 @@
   cursor: pointer;
 }
 
+.return-to-home-link:hover {
+  color: rgb(196, 80, 0);
+}
+
 @media (max-width: 1000px) {
   .checkout-header-middle-section {
     font-size: 20px;
@@ -86,6 +88,11 @@
 }
 
 @media (max-width: 575px) {
+  .checkout-header {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
   .checkout-header-middle-section {
     margin-right: 5px;
   }
@@ -94,6 +101,7 @@
 .checkout-header-right-section {
   text-align: right;
   width: 150px;
+  flex-shrink: 0;
 }
 
 @media (max-width: 1000px) {

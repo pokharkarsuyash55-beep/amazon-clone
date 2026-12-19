@@ -1,27 +1,31 @@
-body {
-  font-family: Roboto, Arial;
-  color: rgb(33, 33, 33);
-  /* The <body> element has a default margin of 8px
-     on all sides. This removes the default margins. */
-  margin: 0;
+
+* {
+  box-sizing: border-box;
 }
 
-/* <p> elements have a default margin on the top
-   and bottom. This removes the default margins. */
+body {
+  font-family: Roboto, Arial, sans-serif;
+  color: rgb(33, 33, 33);
+  margin: 0;
+  font-size: 14px;
+}
+
 p {
   margin: 0;
 }
 
 button {
   cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
 }
 
 select {
   cursor: pointer;
+  font-family: Roboto, Arial, sans-serif;
 }
 
-input, select, button {
-  font-family: Roboto, Arial;
+input {
+  font-family: Roboto, Arial, sans-serif;
 }
 
 .button-primary {
@@ -62,11 +66,6 @@ input, select, button {
   box-shadow: none;
 }
 
-/* These styles will limit text to 2 lines. Anything
-   beyond 2 lines will be replaced with "..."
-   You can find this code by using an A.I. tool or by
-   searching in Google.
-   https://css-tricks.com/almanac/properties/l/line-clamp/ */
 .limit-text-to-2-lines {
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -83,7 +82,6 @@ input, select, button {
   color: rgb(196, 80, 0);
 }
 
-/* Styles for dropdown selectors. */
 select {
   color: rgb(33, 33, 33);
   background-color: rgb(240, 240, 240);
@@ -98,4 +96,12 @@ select {
 select:focus,
 input:focus {
   outline: 2px solid rgb(255, 153, 0);
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid rgb(255, 153, 0);
+  outline-offset: 2px;
 }
