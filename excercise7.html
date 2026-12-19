@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>excercise7</title>
+        <style>
+            .amazon-button{
+                border: none;
+                border-radius: 10px;
+                background-color: rgb(255, 216, 20);
+                padding: 10px 15px;
+            }
+            .uber-button1{
+                background-color: black;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                font-weight: bold;
+                padding: 10px 15px;
+            }
+            .uber-button2{
+                background-color: rgb(230, 230, 230);
+                color: black;
+                border: none;
+                border-radius: 5px;
+                font-weight: bold;
+                padding: 10px 15px;
+                
+            }
+        </style>
+    </head>
+    <body>
+        <p>amazon button</p>
+        <button class="amazon-button"> Add to cart</button>
+        <p>Uber Button</p>
+        <button class="uber-button1">Request Now</button>
+        <button class="uber-button2">Scheduke for Later</button><br><br>
+        <button class="js-button">test  </button>
+        <script>
+            const buttonElement=document.querySelector('.js-button');
+            if(buttonElement.classList.contains('js-button')){
+                console.log('button conatains class js-button');
+            }else{
+                console.log('button does not conatains class js-button');
+
+            }
+
+        </script>
+    </body>
+</html>
